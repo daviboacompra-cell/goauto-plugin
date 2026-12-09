@@ -1,0 +1,12 @@
+{
+  "name": "goauto",
+  "version": "0.1.0",
+  "description": "As automações do GO AUTO no seu programa de IA: cada automação com a sua chave (pareamento pelo código do painel). A IA lê, confere, ajusta o rascunho e testa no Simulador; quem publica é você.",
+  "author": { "name": "GO AUTO" },
+  "mcpServers": {
+    "goauto": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servidor/servidor.mjs"]
+    }
+  }
+}

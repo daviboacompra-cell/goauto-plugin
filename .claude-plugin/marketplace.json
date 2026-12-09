@@ -1,0 +1,13 @@
+{
+  "name": "goauto",
+  "owner": { "name": "GO AUTO" },
+  "metadata": { "description": "As automações do GO AUTO no seu programa de IA." },
+  "plugins": [
+    {
+      "name": "goauto",
+      "source": "./plugin",
+      "description": "Cada automação do GO AUTO com a sua chave: pareie com o código do painel e peça pra IA ler, ajustar e testar a automação (quem publica é você, no painel).",
+      "version": "0.1.0"
+    }
+  ]
+}
