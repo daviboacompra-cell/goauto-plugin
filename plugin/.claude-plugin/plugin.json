@@ -1,12 +1,26 @@
 {
   "name": "goauto",
-  "version": "0.1.0",
-  "description": "As automações do GO AUTO no seu programa de IA: cada automação com a sua chave (pareamento pelo código do painel). A IA lê, confere, ajusta o rascunho e testa no Simulador; quem publica é você.",
-  "author": { "name": "GO AUTO" },
+  "version": "0.2.0",
+  "description": "As automações e os vídeos do GO AUTO no seu programa de IA. Automações: cada uma com a sua chave (pareamento pelo código do painel); a IA lê, confere, ajusta o rascunho e testa no Simulador, e quem publica é você. Vídeos: o Claude deste computador monta os vídeos que você pede no Estúdio do GO AUTO, com os modelos prontos e as regras do estúdio; tudo roda e fica salvo aqui.",
+  "author": {
+    "name": "GO AUTO"
+  },
   "mcpServers": {
     "goauto": {
       "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/servidor/servidor.mjs"]
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servidor/servidor.mjs"
+      ]
+    },
+    "goauto-video": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/video/servidor.mjs",
+        "--sem-prompts"
+      ],
+      "env": {
+        "ESTUDIO_CASA": "goauto"
+      }
     }
   }
 }
