@@ -12,7 +12,7 @@ Precisa do [Node.js](https://nodejs.org) 18 ou mais novo.
 No Claude Code:
 
 ```
-/plugin marketplace add daviboacompra-cell/goauto-plugin
+/plugin marketplace add https://goauto.oddbrowser.com.br/plugin.json
 /plugin install goauto@goauto
 ```
 
@@ -41,12 +41,12 @@ O motor fica em `~/goauto-estudio`, e se atualiza sozinho quando sai versão nov
 
 ## Antigravity e outros programas
 
-Clone este repositório e registre o servidor MCP no programa:
+Baixe o plugin em `https://goauto.oddbrowser.com.br/plugin/goauto-<versão>.zip` (a versão está em `https://goauto.oddbrowser.com.br/plugin.json`), descompacte numa pasta e registre o servidor MCP no programa:
 
 ```json
 { "mcpServers": {
-  "goauto": { "command": "node", "args": ["<pasta do clone>/plugin/servidor/servidor.mjs"] },
-  "goauto-video": { "command": "node", "args": ["<pasta do clone>/plugin/video/servidor.mjs", "--sem-prompts"], "env": { "ESTUDIO_CASA": "goauto" } }
+  "goauto": { "command": "node", "args": ["<pasta do plugin>/plugin/servidor/servidor.mjs"] },
+  "goauto-video": { "command": "node", "args": ["<pasta do plugin>/plugin/video/servidor.mjs", "--sem-prompts"], "env": { "ESTUDIO_CASA": "goauto" } }
 } }
 ```
 
