@@ -45,8 +45,8 @@ Baixe o plugin em `https://goauto.oddbrowser.com.br/plugin/goauto-<versão>.zip`
 
 ```json
 { "mcpServers": {
-  "goauto": { "command": "node", "args": ["<pasta do plugin>/plugin/servidor/servidor.mjs"] },
-  "goauto-video": { "command": "node", "args": ["<pasta do plugin>/plugin/video/servidor.mjs", "--sem-prompts"], "env": { "ESTUDIO_CASA": "goauto" } }
+  "goauto": { "command": "node", "args": ["<pasta do plugin>/servidor/servidor.mjs"] },
+  "goauto-video": { "command": "node", "args": ["<pasta do plugin>/video/servidor.mjs", "--sem-prompts"], "env": { "ESTUDIO_CASA": "goauto" } }
 } }
 ```
 
